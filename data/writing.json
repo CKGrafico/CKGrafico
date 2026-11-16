@@ -1,6 +1,13 @@
 {
-  "checkedOn": "2026-11-06",
+  "checkedOn": "2026-11-16",
   "articles": [
+    {
+      "title": "After six months of Unattended Agentic Development: The profiles we still need",
+      "url": "https://www.linkedin.com/pulse/after-six-months-unattended-agentic-development-we-need-fdez-guerra-97ble/",
+      "publishedAt": "2026-11-11",
+      "lang": "en",
+      "readingMinutes": 5
+    },
     {
       "title": "The 6 steps I follow to take a project from scratch to autonomous loops",
       "url": "https://www.linkedin.com/pulse/6-steps-i-follow-take-project-from-scratch-autonomous-fdez-guerra-tecae/",
@@ -14,13 +21,6 @@
       "publishedAt": "2026-07-08",
       "lang": "en",
       "readingMinutes": 8
-    },
-    {
-      "title": "And then we stopped working alone: the rise of Loop Engineering",
-      "url": "https://www.linkedin.com/pulse/we-stopped-working-alone-rise-loop-engineering-quique-fdez-guerra-a8qxe/",
-      "publishedAt": "2026-06-30",
-      "lang": "en",
-      "readingMinutes": 14
     }
   ]
 }
